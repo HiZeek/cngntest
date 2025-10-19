@@ -1,0 +1,582 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* PPFormula */
+
+/* Thin */
+@font-face {
+  font-family: "PPFormula";
+  src: url("../../public/assets/fonts/PPFormula/PPFormula-SemiCondensedThin.otf")
+    format("opentype");
+  font-weight: 100;
+  font-stretch: semi-condensed;
+  font-style: normal;
+}
+
+/* ExtraLight */
+@font-face {
+  font-family: "PPFormula";
+  src: url("../../public/assets/fonts/PPFormula/PPFormula-CondensedExtralight.otf")
+    format("opentype");
+  font-weight: 200;
+  font-stretch: extra-condensed;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "PPFormula";
+  src: url("../../public/assets/fonts/PPFormula/PPFormula-SemiCondensedExtralight.otf")
+    format("opentype");
+  font-weight: 200;
+  font-stretch: semi-condensed;
+  font-style: normal;
+}
+
+/* Light */
+@font-face {
+  font-family: "PPFormula";
+  src: url("../../public/assets/fonts/PPFormula/PPFormula-Light.otf")
+    format("opentype");
+  font-weight: 300;
+  font-stretch: normal;
+  font-style: normal;
+}
+
+/* Regular / Normal */
+@font-face {
+  font-family: "PPFormula";
+  src: url("../../public/assets/fonts/PPFormula/PPFormula-NarrowRegular.otf")
+    format("opentype");
+  font-weight: 400;
+  font-stretch: condensed;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "PPFormula";
+  src: url("../../public/assets/fonts/PPFormula/PPFormula-ExtendedMedium.otf")
+    format("opentype");
+  font-weight: 400;
+  font-stretch: normal;
+  font-style: normal;
+}
+
+/* Medium */
+@font-face {
+  font-family: "PPFormula";
+  src: url("../../public/assets/fonts/PPFormula/PPFormula-Medium.otf")
+    format("opentype");
+  font-weight: 500;
+  font-stretch: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "PPFormula";
+  src: url("../../public/assets/fonts/PPFormula/PPFormula-SemiCondensedMedium.otf")
+    format("opentype");
+  font-weight: 500;
+  font-stretch: semi-condensed;
+  font-style: normal;
+}
+
+/* SemiBold */
+@font-face {
+  font-family: "PPFormula";
+  src: url("../../public/assets/fonts/PPFormula/PPFormula-NarrowSemibold.otf")
+    format("opentype");
+  font-weight: 600;
+  font-stretch: condensed;
+  font-style: normal;
+}
+
+/* Bold */
+@font-face {
+  font-family: "PPFormula";
+  src: url("../../public/assets/fonts/PPFormula/PPFormula-SemiExtendedBold.otf")
+    format("opentype");
+  font-weight: 700;
+  font-stretch: normal;
+  font-style: normal;
+}
+
+/* ExtraBold */
+@font-face {
+  font-family: "PPFormula";
+  src: url("../../public/assets/fonts/PPFormula/PPFormula-Extrabold.otf")
+    format("opentype");
+  font-weight: 800;
+  font-stretch: normal;
+  font-style: normal;
+}
+
+/* Black / ExtraBlack */
+@font-face {
+  font-family: "PPFormula";
+  src: url("../../public/assets/fonts/PPFormula/PPFormula-CondensedBlack.otf")
+    format("opentype");
+  font-weight: 900;
+  font-stretch: extra-condensed;
+  font-style: normal;
+}
+
+/* TTHoves */
+
+/* Hairline */
+@font-face {
+  font-family: "TTHoves";
+  src: url("../../public/assets/fonts/TTHoves/TTHovesProTrialHairline.ttf")
+    format("truetype");
+  font-weight: 100;
+  font-style: normal;
+}
+
+/* Thin */
+@font-face {
+  font-family: "TTHoves";
+  src: url("../../public/assets/fonts/TTHoves/TTHovesProTrialThin.ttf")
+    format("truetype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+/* ExtraLight */
+@font-face {
+  font-family: "TTHoves";
+  src: url("../../public/assets/fonts/TTHoves/TTHovesProTrialExtraLight.ttf")
+    format("truetype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+/* Light */
+@font-face {
+  font-family: "TTHoves";
+  src: url("../../public/assets/fonts/TTHoves/TTHovesProTrialLight.ttf")
+    format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+/* Regular */
+@font-face {
+  font-family: "TTHoves";
+  src: url("../../public/assets/fonts/TTHoves/TTHovesProTrialRegular.ttf")
+    format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Medium */
+@font-face {
+  font-family: "TTHoves";
+  src: url("../../public/assets/fonts/TTHoves/TTHovesProTrialMedium.ttf")
+    format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+/* Expanded Medium */
+@font-face {
+  font-family: "TTHoves";
+  src: url("../../public/assets/fonts/TTHoves/TTHovesProTrialExpandedMedium.ttf")
+    format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-stretch: expanded;
+}
+
+/* DemiBold */
+@font-face {
+  font-family: "TTHoves";
+  src: url("../../public/assets/fonts/TTHoves/TTHovesProTrialDemiBold.ttf")
+    format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* Bold */
+@font-face {
+  font-family: "TTHoves";
+  src: url("../../public/assets/fonts/TTHoves/TTHovesProTrialBold.ttf")
+    format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Expanded Bold */
+@font-face {
+  font-family: "TTHoves";
+  src: url("../../public/assets/fonts/TTHoves/TTHovesProTrialExpandedBold.ttf")
+    format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-stretch: expanded;
+}
+
+/* ExtraBold */
+@font-face {
+  font-family: "TTHoves";
+  src: url("../../public/assets/fonts/TTHoves/TTHovesProTrialExtraBold.ttf")
+    format("truetype");
+  font-weight: 800;
+  font-style: normal;
+}
+
+/* Sora */
+
+/* Thin */
+@font-face {
+  font-family: "Sora";
+  src: url("../../public/assets/fonts/sora/Sora-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+}
+
+/* ExtraLight */
+@font-face {
+  font-family: "Sora";
+  src: url("../../public/assets/fonts/sora/Sora-ExtraLight.ttf")
+    format("truetype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+/* Light */
+@font-face {
+  font-family: "Sora";
+  src: url("../../public/assets/fonts/sora/Sora-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+/* Regular */
+@font-face {
+  font-family: "Sora";
+  src: url("../../public/assets/fonts/sora/Sora-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* SemiBold */
+@font-face {
+  font-family: "Sora";
+  src: url("../../public/assets/fonts/sora/Sora-SemiBold.ttf")
+    format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* Bold */
+@font-face {
+  font-family: "Sora";
+  src: url("../../public/assets/fonts/sora/Sora-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* ExtraBold */
+@font-face {
+  font-family: "Sora";
+  src: url("../../public/assets/fonts/sora/Sora-ExtraBold.ttf")
+    format("truetype");
+  font-weight: 800;
+  font-style: normal;
+}
+
+/* Basis */
+
+/* Light */
+@font-face {
+  font-family: "BasisGro";
+  src: url("../../public/assets/fonts/BasisGro/BasisGrotesqueMonoPro-Light.ttf")
+    format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+/* Regular */
+@font-face {
+  font-family: "BasisGro";
+  src: url("../../public/assets/fonts/BasisGro/BasisGrotesqueMonoPro-Regular.ttf")
+    format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Medium */
+@font-face {
+  font-family: "BasisGro";
+  src: url("../../public/assets/fonts/BasisGro/BasisGrotesqueMonoPro-Medium.ttf")
+    format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+/* Bold */
+@font-face {
+  font-family: "BasisGro";
+  src: url("../../public/assets/fonts/BasisGro/BasisGrotesqueMonoPro-Bold.ttf")
+    format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --color-foundation-black: var(--foundation-black);
+  --color-foundation-primary: var(--foundation-primary);
+  --color-foundation-alternate: var(--foundation-alternate);
+  --color-neutral-secondary: var(--neutral-secondary);
+  --color-neutral-tertiary: var(--neutral-tertiary);
+  --color-neutral-disabled: var(--neutral-disabled);
+  --color-neutral-tertiary-text: var(--neutral-tertiary-text);
+  --color-neutral-disabled-text: var(--neutral-disabled-text);
+  --color-neutral-secondary-border: var(--neutral-secondary-border);
+  --color-neutral-inverse-primary: var(--neutral-inverse-primary);
+  --color-neutral-inverse-secondary: var(--neutral-inverse-secondary);
+  --color-neutral-inverse-tertiary: var(--neutral-inverse-tertiary);
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-dark: var(--brand-primary-dark);
+  --color-brand-primary-dark2: var(--brand-primary-dark2);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-tertiary: var(--brand-tertiary);
+  --color-brand-primary-text: var(--brand-primary-text);
+  --color-brand-primary-border: var(--brand-primary-border);
+  --color-brand-inverse-border: var(--brand-inverse-border);
+  --color-brand2-primary: var(--brand2-primary);
+  --color-brand2-secondary: var(--brand2-secondary);
+  --color-brand2-tertiary: var(--brand2-tertiary);
+  --color-brand2-primary-text: var(--brand2-primary-text);
+  --color-brand2-primary-border: var(--brand2-primary-border);
+  --color-brand2-inverse-border: var(--brand2-inverse-border);
+  --color-semantic-success-subtle: var(--semantic-success-subtle);
+  --color-semantic-success-bold: var(--semantic-success-bold);
+  --color-semantic-success-primary: var(--semantic-success-primary);
+  --color-semantic-success-primary-border: var(
+    --semantic-success-primary-border
+  );
+  --color-semantic-success-inverse-border: var(
+    --semantic-success-inverse-border
+  );
+  --color-semantic-info-subtle: var(--semantic-info-subtle);
+  --color-semantic-info-bold: var(--semantic-info-bold);
+  --color-semantic-info-primary-border: var(--semantic-info-primary-border);
+  --color-semantic-info-inverse-border: var(--semantic-info-inverse-border);
+  --color-gray-background-primary: var(--gray-background-primary);
+  --color-gray-text-primary-text: var(--gray-text-primary-text);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+
+  /* Added Color */
+
+  /* bg */
+  --foundation-black: #171616;
+  --neutral-secondary: #fafafa;
+  --neutral-tertiary: #e6e6e6;
+  --neutral-disabled: #d2d2d2;
+  --neutral-tertiary-text: #807c7c;
+  --neutral-disabled-text: #bdbdbd;
+  --neutral-secondary-border: #a9a9a9;
+  --neutral-inverse-primary: #433d3d;
+  --neutral-inverse-secondary: #575252;
+  --neutral-inverse-tertiary: #6c6666;
+  --brand-primary: #8859eb;
+  --brand-primary-dark: #4d3285;
+  --brand-primary-dark2: #120c20;
+  --brand-secondary: #c8aeff;
+  --brand-tertiary: #f5f0ff;
+  --brand-primary-text: #8758e9;
+  --brand-primary-border: #5731a7;
+  --brand-inverse-border: #decfff;
+  --brand2-primary: #ca9975;
+  --brand2-secondary: #ffd9bd;
+  --brand2-tertiary: #fff9f5;
+  --brand2-primary-text: #e7b38c;
+  --brand2-primary-border: #8f694b;
+  --brand2-inverse-border: #ffe9d9;
+  --gray-background-primary: #f8f8f8;
+  --gray-text-primary-text: #939393;
+
+  /* icon */
+  --semantic-success-subtle: #effff6;
+  --semantic-success-bold: #47d381;
+  --semantic-success-primary: #33b168;
+  --semantic-success-primary-border: #238f50;
+  --semantic-success-inverse-border: #ccffe1;
+  --semantic-info-subtle: #fff9e8;
+  --semantic-info-bold: #f2bc1a;
+  --semantic-info-primary-border: #d09e0a;
+  --semantic-info-inverse-border: #ffecb5;
+
+  /* ends here */
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+
+  /* Added Color */
+
+  /* bg */
+  --foundation-primary: #110b1f;
+  --foundation-alternate: #241f31;
+  --neutral-secondary: #fafafa;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  .PPFormula {
+    font-family: "PPFormula", sans-serif;
+  }
+
+  p,
+  .TTHoves {
+    font-family: "TTHoves", sans-serif;
+  }
+
+  .sora {
+    font-family: "Sora", sans-serif;
+  }
+
+  .BasisGro {
+    font-family: "BasisGro", sans-serif;
+  }
+
+  .btn-shadow {
+    box-shadow: 0px 0px 0px 7px #8859eb12 !important;
+  }
+
+  .nav-shadow {
+    box-shadow: 0px 36px 71.7px -28px #8859eb0d;
+  }
+
+  .top-nav {
+    background: linear-gradient(90deg, #8859eb 0%, #4d3285 100%);
+  }
+
+  .use-cases-bg {
+    background-image: url("../../public/assets/images/Mohaka.png");
+    background-size: cover;
+    background-position: center;
+  }
+
+  .hero-bg {
+    background-image: url("../../public/assets/images/darkbg.png");
+    background-size: cover;
+    background-position: center;
+  }
+}
